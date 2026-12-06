@@ -1,0 +1,257 @@
+.vault-page {
+  width: 100%;
+  padding: 30px;
+  color: #1e293b;
+}
+
+
+.vault-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  gap: 15px;
+}
+
+.vault-header h1 {
+  margin: 0;
+  color: #172554;
+  font-size: 28px;
+}
+
+.vault-header p {
+  margin-top: 8px;
+  color: #64748b;
+}
+
+/*password buttons*/
+.add-password-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 9px;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+
+.add-password-button:hover {
+  background: #1d4ed8;
+}
+
+.add-password-button:active {
+  transform: scale(0.98);
+}
+
+/*the search field*/
+.vault-search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  margin-bottom: 25px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 11px;
+  color: #64748b;
+}
+
+.vault-search input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #1e293b;
+  font-size: 14px;
+}
+
+/*saved accounts */
+.vault-container {
+  padding: 25px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.04);
+}
+
+.vault-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.vault-section-heading h2 {
+  margin: 0;
+  font-size: 20px;
+  color: #172554;
+}
+
+.vault-section-heading span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+/*individual saved rows */
+.vault-account {
+  display: grid;
+  grid-template-columns: minmax(180px, 1.2fr) minmax(150px, 1fr) minmax(140px, 1fr);
+  align-items: center;
+  gap: 20px;
+  padding: 20px 0;
+  border-top: 1px solid #e2e8f0;
+}
+
+/* site and user details */
+.account-information {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 0;
+}
+
+.account-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  border-radius: 11px;
+  background: #dbeafe;
+  color: #2563eb;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.account-details h3 {
+  margin: 0 0 5px;
+  font-size: 15px;
+}
+
+.account-details p {
+  margin: 0 0 5px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.account-details{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.account-category {
+  color: #2563eb;
+  font-size: 11px;
+}
+
+/*password visibility */
+.account-password {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-width: 0;
+  color: #334155;
+  font-size: 13px;
+  font-family: monospace;
+}
+
+.account-password > span {
+  overflow-wrap: anywhere;
+}
+
+.visibility-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px;
+  border: none;
+  border-radius: 7px;
+  background: #eff6ff;
+  color: #2563eb;
+  cursor: pointer;
+}
+
+.visibility-button:hover {
+  background: #dbeafe;
+}
+
+/*account risk info */
+.account-risk {
+  text-align: right;
+}
+
+.risk-label {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.risk-label.low {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.risk-label.high {
+  color: #c2410c;
+  background: #ffedd5;
+}
+
+.risk-label.critical {
+  color: #b91c1c;
+  background: #fee2e2;
+}
+
+.account-risk p {
+  margin: 7px 0 0;
+  color: #64748b;
+  font-size: 12px;
+}
+
+/*for messages shown when no search found*/
+.no-accounts {
+  padding: 30px 0;
+  text-align: center;
+  color: #64748b;
+}
+
+/*adjust for smaller screens*/
+@media (max-width: 900px) {
+  .vault-account {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .account-risk {
+    grid-column: 1 / -1;
+    text-align: left;
+  }
+}
+
+@media (max-width: 600px) {
+  .vault-page {
+    padding: 18px;
+  }
+
+  .vault-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .vault-account {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .account-risk {
+    grid-column: auto;
+  }
+}
