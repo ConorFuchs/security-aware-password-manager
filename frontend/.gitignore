@@ -26,3 +26,10 @@ dist-ssr
 .env
 .env.*
 !.env.example
+backend/target/
+.env
+.env.*
+!.env.example
+.idea/
+*.iml
+*.log
